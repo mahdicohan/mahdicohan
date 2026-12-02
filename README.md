@@ -3,7 +3,7 @@
 **BI & Data Analytics Engineer** · Power BI · SQL Server · PostgreSQL
 Based in Yerevan, Armenia · open to relocation within Europe
 
-I build, maintain, and improve Databases, Data Warehouses, Data Pipelines (ETL), Dashboards, Reports, and the underlying SQL code. Since 2020 I've delivered dashboards for 30+ retail clients, on star-schema models fed from several ERP databases. Before that I spent four years as a SQL Server and PostgreSQL DBA, so I care about the layer underneath the report: query plans, indexes, incremental loads, and numbers that match the source system.
+I enjoy turning raw data into reliable, meaningful, and actionable insights. I work with databases, SQL, data pipelines, data warehouses, and BI solutions to build efficient data systems and analytics products. Since 2020 I've delivered dashboards for 30+ retail clients, on star-schema models fed from several ERP databases. Before that I spent four years as a SQL Server and PostgreSQL DBA, so I care about the layer underneath the report: query plans, indexes, incremental loads, and numbers that match the source system.
 
 ### What I work with
 
