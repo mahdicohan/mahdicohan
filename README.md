@@ -1,31 +1,33 @@
-## Hi, I'm Mahdi Kohan 👋
+# Hi, I'm Mahdi Kohan (Utana) 👋
 
-**BI & Data Analytics Engineer** · Power BI · SQL Server · PostgreSQL
-Based in Yerevan, Armenia · open to relocation within Europe
+**BI & Data Engineer · Analytics, Data Warehousing & Database Engineering**
+Based in Yerevan · open to relocation within Europe and to remote roles
 
-I enjoy turning raw data into reliable, meaningful, and actionable insights. I work with databases, SQL, data pipelines, data warehouses, and BI solutions to build efficient data systems and analytics products. Since 2020 I've delivered dashboards for 30+ retail clients, on star-schema models fed from several ERP databases. Before that I spent four years as a SQL Server and PostgreSQL DBA, so I care about the layer underneath the report: query plans, indexes, incremental loads, and numbers that match the source system.
+I turn messy operational data into platforms people trust. In 20 years of IT, I moved from systems administration to SQL Server and PostgreSQL administration, and since 2020 I have built BI and data platforms for 30+ retail clients.
 
-### What I work with
+- 📊 **BI & analytics:** star-schema models over several ERP databases (fact tables of 50–100M rows), Power BI, DAX, SSAS Tabular, KPI definitions agreed with finance teams
+- 🔄 **Data warehousing & ETL:** SSIS, T-SQL, incremental loads (MERGE, timestamps, CDC), data reconciliation
+- 🗄️ **Databases:** SQL Server and PostgreSQL (largest 4+ TB), Always On, performance tuning, HA/DR
+- ⚡ **Now:** building real-time analytics with Debezium CDC → ClickHouse → live dashboards
 
-- **BI:** Power BI (data modeling, DAX, Power Query, row-level security, Report Server), SSAS Tabular, DAX Studio, Tabular Editor
-- **Databases:** SQL Server / T-SQL (performance tuning, Extended Events, Always On), PostgreSQL / SQL, MySQL
-- **ETL & warehousing:** dimensional modeling, SSIS, incremental loads (MERGE, CDC), stored procedures
-- **Infrastructure:** Docker, Linux, PowerShell, Git, Grafana
+## 🧰 Stack
 
-### What I'm working on now
+**Use in production:** Power BI · DAX · Power Query M · SSAS Tabular · SQL Server / T-SQL · SSIS · PostgreSQL · ClickHouse · Debezium · DAX Studio · Tabular Editor · Docker · VMware · Linux · PowerShell · Git · Veeam · NetBird · Mattermost
 
-- A real-time analytics platform for a client: CDC with **Debezium** into **ClickHouse**, feeding live dashboards
-- A portfolio project on **payment performance analytics** (authorization rates, declines, retries, recovery): coming to this profile soon
+**Currently learning (hands-on labs):** dbt · Airflow · Kafka · Apache Superset · Metabase · Python
 
-### Currently learning
+## 🔨 Projects
 
-Python for data work · Apache Superset and Metabase · Airflow and dbt · Kafka · BigQuery, Snowflake, Databricks, Synapse, Fabric, Redshift
+- **Nordlane Parcel** (in progress): a reproducible data platform for a fictional last-mile delivery company: PostgreSQL/PostGIS, CDC, dbt on DuckDB and BigQuery, with every design decision recorded.
+- **Retail analytics lab** (in progress): synthetic retail data streamed from Python through PostgreSQL and ClickHouse into dashboards, all in containers.
+- **PowerBIWOW:** my solutions to Workout Wednesday Power BI challenges.
 
-### Languages
+## 🌍 Languages
 
-English (professional working) · German (refreshing my B1) · Persian (native)
+Persian (native) · English (professional working) · German (B1 course completed, refreshing)
 
-### Contact
+## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/mahdikohan) · fardkohan@gmail.com
+[dataloomery.com](https://dataloomery.com) · [LinkedIn](https://www.linkedin.com/in/mahdikohan) · fardkohan@gmail.com
 
+<sub>Off the keyboard: former member of Iran's national rock climbing team 🧗</sub>
