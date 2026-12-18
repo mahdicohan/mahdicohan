@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark_1.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light_1.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
   <img alt="Mahdi Kohan (Utana), BI and Data Engineer. Raw data in, woven insight out." src="assets/banner-dark.svg" width="100%">
 </picture>
 
@@ -39,37 +39,11 @@ ORDER BY started DESC;
 
 ## 🧵 Career lineage
 
-Each step carried something forward into the next one.
-
-```mermaid
-flowchart TB
-    subgraph R1[" "]
-        direction LR
-        A["<b>2006</b><br/>Started in IT<br/>retail ERP software"]
-        B["<b>2012–2016</b><br/>Systems administrator<br/>servers · VMware · Linux"]
-        C["<b>2016–2020</b><br/>SQL Server & PostgreSQL DBA<br/>4+ TB · Always On · HA/DR"]
-        A -->|"retail domain"| B
-        B -->|"uptime mindset"| C
-    end
-    subgraph R2[" "]
-        direction LR
-        D["<b>2020–2026</b><br/>BI, data & DB engineer<br/>star schemas · SSAS · Power BI · CDC"]
-        E["<b>Now</b><br/>Open-source data platform<br/>dbt · Airflow · BigQuery"]
-        F["<b>Next</b><br/>A data team in the EU"]
-        D -->|"business KPIs"| E
-        E -.->|"open to roles"| F
-    end
-    C -->|"query tuning & data integrity"| D
-
-    classDef past fill:#171A3A,stroke:#3A3F78,color:#F4EFE6
-    classDef now fill:#F2A93B,stroke:#F2A93B,color:#0E1024
-    classDef next fill:#0E1024,stroke:#2EC4B6,color:#F4EFE6,stroke-dasharray:5 4
-    classDef row fill:transparent,stroke:transparent
-    class A,B,C,D past
-    class E now
-    class F next
-    class R1,R2 row
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/career-lineage-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/career-lineage-light.svg">
+  <img alt="Career lineage: 2006 started in IT, 2012–2016 systems administrator, 2016–2020 database administrator, 2020–2026 BI, data and DB engineer, now an open-source data platform, next a data team in the EU." src="assets/career-lineage-dark.svg" width="100%">
+</picture>
 
 ## 🧰 Stack
 
