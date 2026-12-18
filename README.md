@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark_1.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light_1.svg">
   <img alt="Mahdi Kohan (Utana), BI and Data Engineer. Raw data in, woven insight out." src="assets/banner-dark.svg" width="100%">
 </picture>
 
